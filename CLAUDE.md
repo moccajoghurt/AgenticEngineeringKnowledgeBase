@@ -33,12 +33,7 @@ Three layers, matching `llm-wiki.md`:
 ### Directory layout
 
 ```
-raw/                        # source documents (immutable)
-  papers/                   # research papers (PDFs and/or extracted markdown)
-  articles/                 # blog posts, articles (markdown via Obsidian Web Clipper)
-  talks/                    # talk transcripts, conference notes
-  docs/                     # official framework/tool docs
-  threads/                  # tweet threads, forum discussions
+raw/                        # source documents (immutable) — flat; type tracked in frontmatter
   assets/                   # downloaded images referenced by raw/ documents
 
 wiki/
@@ -82,7 +77,7 @@ org: Anthropic
 published: 2024-12-19
 ingested: 2026-05-13
 source_kind: article            # article | paper | talk | docs | thread | video
-source_path: raw/articles/anthropic-building-effective-agents.md
+source_path: raw/anthropic-building-effective-agents.md
 url: https://www.anthropic.com/research/building-effective-agents
 tags: [patterns, orchestration, workflows]
 ---
