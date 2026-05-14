@@ -1,7 +1,5 @@
 # Obsidian
-.obsidian/workspace*
-.obsidian/cache
-.obsidian/hotkeys.json
+.obsidian/
 
 # OS
 .DS_Store
