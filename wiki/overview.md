@@ -1,6 +1,6 @@
 ---
 type: overview
-updated: 2026-05-13
+updated: 2026-05-14
 ---
 
 # Overview — Agentic Engineering
@@ -48,4 +48,4 @@ This list is not authoritative — replace as the field moves.
 
 ## Status
 
-Wiki is empty as of 2026-05-13. Scaffold only. Ingest the first source to start filling it out.
+First ingest: [[sources/howborisusesclaudecode]] on 2026-05-14 — seeded [[claude-code]], [[boris-cherny]], [[anthropic]], and 10 pattern/concept/capability pages. See [[wiki/log|log]] for the full punch list.
