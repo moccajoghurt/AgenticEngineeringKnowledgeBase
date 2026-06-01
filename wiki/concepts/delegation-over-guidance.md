@@ -7,6 +7,7 @@ first_seen: 2026-04
 tags: [prompting, workflow, opus-4-7]
 sources:
   - [[sources/howborisusesclaudecode]]
+  - [[sources/deep-research-agentic-se-2026]]
 ---
 
 # Delegation over Guidance
@@ -67,8 +68,12 @@ Delegation only works once you trust the model + the verification loop + the per
 - **Tasks you don't know how to verify**. If you can't write acceptance criteria, you can't delegate — clarify the problem first.
 - **Learning the codebase**: micro-engagement is the point. Use the `Explanatory` or `Learning` output style.
 
+## The delegation ceiling
+The 2026 cross-source data tempers the enthusiasm: developers use AI in ~60% of their work but can *fully* delegate only **0–20%** of tasks. Delegation is the right center of gravity, but it's bounded — the human role concentrates in architecture, direction, quality evaluation, and problem definition, with verification keeping the delegated portion honest. See [[sources/deep-research-agentic-se-2026]] and [[2026-agentic-engineering-operating-model]].
+
 ## Related
 - [[verification-feedback-loop]] — prerequisite. Delegation without verification = no quality signal.
+- [[agentic-developer-experience]] — the runtime of control surfaces that makes walk-away delegation safe.
 - [[auto-mode]] — prerequisite. Delegation with permission prompts = pseudo-delegation.
 - [[ralph-loop]] — productized delegation: brief + completion condition + walk away.
 - [[parallel-worktree-fanout]] — the natural multiplier.

@@ -7,6 +7,7 @@ first_seen: 2024
 tags: [verification, feedback, evaluation, quality]
 sources:
   - [[sources/howborisusesclaudecode]]
+  - [[sources/deep-research-agentic-se-2026]]
 ---
 
 # Verification Feedback Loop
@@ -49,7 +50,11 @@ The common shape: a deterministic command the agent can run that produces signal
 ## Why this is *the* lever
 Models get smarter every year. The biggest variance between teams getting great vs. mediocre results isn't model choice — it's whether the model has a way to close the loop. Verification is the universal multiplier: it makes any model better, and it scales (a scheduled agent at 3am has no human to ask; the verification loop is the only thing keeping it honest).
 
+## Structural form
+The [[generator-evaluator]] architecture is this principle scaled to multi-agent, long-running runs: a separate evaluator agent (not the generator) validates each chunk against a negotiated "sprint contract." Anthropic's 2026 harness finding adds a key caveat — the separate evaluator is only worth its cost when the task exceeds the model's reliable solo boundary; for bounded tasks a single deterministic gate suffices. See [[sources/deep-research-agentic-se-2026]].
+
 ## Related
+- [[generator-evaluator]] — the structural, multi-agent form of this principle.
 - [[ralph-loop]] — uses verification as the loop-exit condition.
 - [[scheduled-agents]] — verification is mandatory for unattended runs.
 - [[delegation-over-guidance]] — delegation only works if the agent can verify its own work without coming back for guidance.

@@ -1,6 +1,6 @@
 ---
 type: overview
-updated: 2026-05-14
+updated: 2026-05-31
 ---
 
 # Overview — Agentic Engineering
@@ -48,4 +48,7 @@ This list is not authoritative — replace as the field moves.
 
 ## Status
 
-First ingest: [[sources/howborisusesclaudecode]] on 2026-05-14 — seeded [[claude-code]], [[boris-cherny]], [[anthropic]], and 10 pattern/concept/capability pages. See [[wiki/log|log]] for the full punch list.
+- 2026-05-14 — first ingest: [[sources/howborisusesclaudecode]] seeded [[claude-code]], [[boris-cherny]], [[anthropic]], and 10 pattern/concept/capability pages.
+- 2026-05-31 — ingest: [[sources/deep-research-agentic-se-2026]] added the [[2026-agentic-engineering-operating-model]] synthesis, [[generator-evaluator]] (first architecture page), and concepts [[spec-driven-development]], [[agent-instruction-files]], [[agentic-developer-experience]].
+
+See [[wiki/log|log]] for the full punch list.

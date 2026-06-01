@@ -73,7 +73,7 @@ Slack, Sentry, BigQuery (via `bq` CLI), GitHub Action (`/install-github-action`)
 `--worktree` / `-w`, `--tmux`, `--teleport`, `--name`, `--add-dir`, `--agent`, `--bare`, `--resume`, `--fork-session`, `--enable-auto-mode`, `--permission-mode=dontAsk`, `-p` (non-interactive).
 
 ## Comparable to
-[[frameworks/aider]], [[frameworks/codex]], [[frameworks/cursor]] (less direct), [[frameworks/opencode]] — to be ingested.
+Aider, Codex, Cursor (less direct), OpenCode — no pages yet; un-linked until a dedicated source is ingested.
 
 ## Sources
 - [[sources/howborisusesclaudecode]] — primary digest of usage patterns.

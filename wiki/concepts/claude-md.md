@@ -7,6 +7,7 @@ first_seen: 2024
 tags: [memory, prompting, claude-code, rules]
 sources:
   - [[sources/howborisusesclaudecode]]
+  - [[sources/deep-research-agentic-se-2026]]
 ---
 
 # CLAUDE.md
@@ -57,7 +58,7 @@ Net effect: a rule file that monotonically improves as the team uses the agent. 
 
 ## Implementations
 - [[claude-code]] — native.
-- Many other coding agents have an equivalent (`.cursorrules`, `.aiderrules`, etc.). The pattern generalizes; the name is Claude-specific.
+- Many other coding agents have an equivalent (`AGENTS.md`, `copilot-instructions.md`, Kiro steering files, `.cursorrules`, `.aiderrules`, etc.). `CLAUDE.md` is one instance of the cross-vendor [[agent-instruction-files]] family — the pattern generalizes; the name is Claude-specific.
 
 ## Sources
 - [[sources/howborisusesclaudecode]] — Chapter 1 Tips 4–5, Chapter 2 Tip 3.
